@@ -228,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/RituPatel16/LeetCode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/RituPatel16/LeetCode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/RituPatel16/LeetCode/tree/master/0013-roman-to-integer) |
+| [0029-divide-two-integers](https://github.com/RituPatel16/LeetCode/tree/master/0029-divide-two-integers) |
 | [0048-rotate-image](https://github.com/RituPatel16/LeetCode/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/RituPatel16/LeetCode/tree/master/0066-plus-one) |
 | [0168-excel-sheet-column-title](https://github.com/RituPatel16/LeetCode/tree/master/0168-excel-sheet-column-title) |
@@ -335,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/RituPatel16/LeetCode/tree/master/0029-divide-two-integers) |
 | [0136-single-number](https://github.com/RituPatel16/LeetCode/tree/master/0136-single-number) |
 | [0201-bitwise-and-of-numbers-range](https://github.com/RituPatel16/LeetCode/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0268-missing-number](https://github.com/RituPatel16/LeetCode/tree/master/0268-missing-number) |
