@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/RituPatel16/LeetCode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/RituPatel16/LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/RituPatel16/LeetCode/tree/master/0283-move-zeroes) |
+| [0322-coin-change](https://github.com/RituPatel16/LeetCode/tree/master/0322-coin-change) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/RituPatel16/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0435-non-overlapping-intervals](https://github.com/RituPatel16/LeetCode/tree/master/0435-non-overlapping-intervals) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/RituPatel16/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -269,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/RituPatel16/LeetCode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/RituPatel16/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/RituPatel16/LeetCode/tree/master/0152-maximum-product-subarray) |
+| [0322-coin-change](https://github.com/RituPatel16/LeetCode/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/RituPatel16/LeetCode/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/RituPatel16/LeetCode/tree/master/0392-is-subsequence) |
 | [0435-non-overlapping-intervals](https://github.com/RituPatel16/LeetCode/tree/master/0435-non-overlapping-intervals) |
@@ -559,6 +561,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/RituPatel16/LeetCode/tree/master/0322-coin-change) |
 | [1267-count-servers-that-communicate](https://github.com/RituPatel16/LeetCode/tree/master/1267-count-servers-that-communicate) |
 ## Union-Find
 |  |
@@ -580,4 +583,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/RituPatel16/LeetCode/tree/master/1201-ugly-number-iii) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/RituPatel16/LeetCode/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/RituPatel16/LeetCode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
